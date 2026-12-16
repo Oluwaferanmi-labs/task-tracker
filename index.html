@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Tracker</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Task Tracker</h1>
+        <p class="subtitle">Keep track of your tasks and mark them as completed!</p>
+        <form id="task-form">
+            <input type="text" id="task-input" placeholder="Enter a new task">
+            <button type="submit" id="addbtn">Add Task</button>
+        </form>
+        <div class="stats">
+            <div class="stat">
+                <span class="stat-label">Total</span>
+                <span class="stat-number" id="total">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Completed</span>
+                <span class="stat-number" id="completed">0</span>
+            </div>
+        </div>
+        <ul id="task-list"></ul>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>
