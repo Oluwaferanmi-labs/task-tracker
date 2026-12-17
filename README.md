@@ -2,7 +2,7 @@
 
 ![Task Tracker screenshot](Screenshot.png)
 
-**Live demo:** https://oluwaferanmi-labs.github.io/task-tracker/
+**Live demo:** https://oluwaferanmi-lab.github.io/task-tracker/
 
 ## About
 
