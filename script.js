@@ -3,7 +3,10 @@ const taskform=document.getElementById("task-form");
 const tasklist=document.getElementById("task-list");
 const totalSpan=document.getElementById("total");
 const completedSpan=document.getElementById("completed");
-let tasks=[];
+let tasks= JSON.parse(localStorage.getItem("tasks")) || [];
+function saveTasks(){
+    localStorage.setItem("tasks", JSON.stringify(tasks));
+}
 function renderTasks(){
     tasklist.innerHTML="";
     let completedCount = 0;
@@ -39,6 +42,7 @@ function renderTasks(){
     }
     totalSpan.textContent = tasks.length;
     completedSpan.textContent = completedCount;
+    saveTasks();
 }
 taskform.addEventListener("submit", function(event){
     event.preventDefault();
@@ -53,4 +57,6 @@ taskform.addEventListener("submit", function(event){
         alert("Please enter a task.");
     }
 });
+
+renderTasks();
 
